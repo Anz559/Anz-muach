@@ -788,7 +788,7 @@ PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImlkIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9IlVURi04
       const submit = document.getElementById('downloadSubmit');
       submit.disabled = true;
       submit.textContent = 'Sedang memproses…';
-      downloadStatus.textContent = 'Menghubungi Azbry API…';
+      downloadStatus.textContent = 'Menghubungi unduhan..';
       try {
         const endpoint = AZBRY_BASE + AZBRY_ENDPOINTS[downloadMode];
         const requestUrl = endpoint + '?' + new URLSearchParams({ url: mediaUrl }).toString();
